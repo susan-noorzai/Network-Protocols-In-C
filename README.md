@@ -2,6 +2,32 @@
 
 A collection of C networking projects exploring application-layer protocols, socket programming, and reliable data transmission. This repository documents implementations developed across seven projects, progressing from HTTP clients and servers to a custom Reliable UDP (RUDP) transport protocol.
 
+## Screenshots fron INDIANA UNIVERSITY Autograder
+
+### Screenshot S1
+![Screenshot S1](./screenshots/s1.png)
+
+### Screenshot S2
+![Screenshot S2](./screenshots/s2.png)
+
+### Screenshot S3
+![Screenshot S3](./screenshots/s3.png)
+
+### Screenshot S4
+![Screenshot S4](./screenshots/s4.png)
+
+### Screenshot S5
+![Screenshot S5](./screenshots/s5.png)
+
+### Screenshot S6
+![Screenshot S6](./screenshots/s6.png)
+
+### Screenshot S7
+![Screenshot S7](./screenshots/s7.png)
+
+---
+
+# Network Protocols in C
 ## Overview
 
 The projects explore how network applications communicate, how protocols structure requests and responses, and how reliable delivery can be implemented on top of UDP.
